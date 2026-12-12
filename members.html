@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club Members</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.11.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="elements.html">Element Checker</a>
+    <a href="members.html" aria-current="page">Club Members</a>
+    <a href="creator.html">Meet the Creator</a>
+  </nav>
+  <main>
+    <h1>Club Members</h1>
+    <p class="subtitle">Add a new club member</p>
+    <label for="first_name">First name</label>
+    <input type="text" id="first_name" autocomplete="off">
+    <label for="last_name">Last name</label>
+    <input type="text" id="last_name" autocomplete="off">
+    <button type="button" py-click="result_checker">Submit</button>
+    <div id="result" aria-live="polite">Submit a name to see all members.</div>
+  </main>
+  <footer>&copy; 2026 Enzo Isidro, ICT 10 Student Showcase</footer>
+  <script type="py" src="./members.py"></script>
+</body>
+</html>
